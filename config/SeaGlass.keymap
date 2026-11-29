@@ -288,6 +288,62 @@
 
             label = "ASTER";
         };
+
+        ctPGUP: ctPGUP {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LCTRL>,
+                <&macro_wait_time 80>,
+                <&kp PG_UP>,
+                <&macro_release>,
+                <&kp PG_UP &kp LCTRL>;
+
+            label = "CTPGUP";
+        };
+
+        ctPGDN: ctPGDN {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LCTRL>,
+                <&macro_wait_time 80>,
+                <&kp PAGE_DOWN>,
+                <&macro_release>,
+                <&kp PAGE_DOWN &kp LCTRL>;
+
+            label = "CTPGDN";
+        };
+
+        altESC: altESC {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LEFT_ALT>,
+                <&macro_wait_time 80>,
+                <&kp ESCAPE>,
+                <&macro_release>,
+                <&kp ESCAPE &kp LEFT_ALT>;
+
+            label = "ALTESC";
+        };
+
+        saltESC: saltESC {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LEFT_ALT &kp LSHFT>,
+                <&macro_wait_time 80>,
+                <&kp ESCAPE>,
+                <&macro_release>,
+                <&kp ESCAPE &kp LEFT_ALT &kp LSHFT>;
+
+            label = "SALTESC";
+        };
     };
 
     behaviors {
@@ -382,6 +438,43 @@
             #binding-cells = <0>;
             bindings = <&kp SLASH>, <&pl>;
         };
+
+        cw: cw {
+            compatible = "zmk,behavior-caps-word";
+            label = "CW";
+            #binding-cells = <0>;
+            continue-list = <A B C D E F G H I J K L M N O P Q R S T U V W X Y Z N1 N2 N3 N4 N5 N6 N7 N8 N9 N0 MINUS DEL BACKSPACE LEFT_ARROW RIGHT_ARROW>;
+            mods = <(MOD_LSFT)>;
+        };
+    };
+
+    combos {
+        compatible = "zmk,combos";
+
+        muhenkan {
+            bindings = <&kp INT_MUHENKAN>;
+            key-positions = <13 16>;
+        };
+
+        henkan {
+            bindings = <&kp INT_HENKAN>;
+            key-positions = <12 17>;
+        };
+
+        ime {
+            bindings = <&kp GRAVE>;
+            key-positions = <14 15>;
+        };
+
+        cw {
+            bindings = <&cw>;
+            key-positions = <11 18>;
+        };
+
+        sk {
+            bindings = <&sk LSHFT>;
+            key-positions = <10 19>;
+        };
     };
 
     keymap {
@@ -461,10 +554,10 @@
 
         SCROLL {
             bindings = <
-&none  &none           &kp UP_ARROW    &none      &none  &none     &none      &none      &none         &none
+&none  &ctPGUP         &kp UP_ARROW    &ctPGDN    &none  &none     &none      &none      &none         &none
 &none  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT  &none  &kp LWIN  &kp LSHFT  &kp LCTRL  &kp LEFT_ALT  &none
 &none  &none           &none           &none      &none  &none     &none      &none      &none         &none
-&none  &none           &none           &none      &none  &none     &none      &none      &none         &none
+&none  &none           &saltESC        &altESC    &none  &none     &none      &none      &none         &none
                                                          &mkp MB4  &mkp MB5
             >;
         };
