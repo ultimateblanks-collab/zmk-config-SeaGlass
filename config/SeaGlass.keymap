@@ -340,6 +340,34 @@
             flavor = "balanced";
             hold-trigger-key-positions = <5 6 7 8 9 15 16 17 18 19 25 26 27 28 29 35 36 37 38 39 40 41>;
         };
+
+        L_TLHRM: L_TLHRM {
+            compatible = "zmk,behavior-hold-tap";
+            label = "L_TLHRM";
+            bindings = <&kp>, <&kp>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <300>;
+            quick-tap-ms = <180>;
+            require-prior-idle-ms = <200>;
+            flavor = "balanced";
+            hold-trigger-key-positions = <5 6 7 8 9 15 16 17 18 19 25 26 27 28 29 35 36 37 38 39 40 41>;
+            hold-trigger-on-release;
+        };
+
+        R_TLHRM: R_TLHRM {
+            compatible = "zmk,behavior-hold-tap";
+            label = "R_TLHRM";
+            bindings = <&kp>, <&kp>;
+
+            #binding-cells = <2>;
+            tapping-term-ms = <300>;
+            quick-tap-ms = <180>;
+            require-prior-idle-ms = <200>;
+            flavor = "balanced";
+            hold-trigger-on-release;
+            hold-trigger-key-positions = <0 1 2 3 4 10 11 12 13 14 20 21 22 23 24 30 31 32 33 34>;
+        };
     };
 
     keymap {
@@ -347,11 +375,11 @@
 
         default_layer {
             bindings = <
-&lt 5 Q           &kp W      &kp E         &kp R          &lt 2 T    &lt 5 Y   &kp U              &kp I        &kp O            &lt 7 P
-&kp A             &kp S      &kp D         &kp F          &kp G      &kp H     &kp J              &kp K        &kp L            &kp ENTER
-&mt LEFT_SHIFT Z  &kp X      &kp C         &kp V          &kp B      &kp N     &kp M              &kp COMMA    &kp PERIOD       &mt RIGHT_SHIFT MINUS
-&kp LEFT_SHIFT    &kp LCTRL  &kp LEFT_ALT  &TL_L 2 ENTER  &kp SPACE  &kp TAB   &TL_R 7 BACKSPACE  &lt 6 ENTER  &kp RIGHT_SHIFT  &lt 7 ESCAPE
-                                                                     &mkp MB1  &mkp MB2
+&lt 5 Q           &kp W            &kp E             &kp R             &lt 2 T          &lt 5 Y          &kp U              &kp I             &kp O                 &lt 7 P
+&kp A             &L_TLHRM LALT S  &L_TLHRM LCTRL D  &L_TLHRM LSHFT F  &L_TLHRM LWIN G  &R_TLHRM RWIN H  &R_TLHRM RSHFT J   &R_TLHRM RCTRL K  &R_TLHRM RIGHT_ALT L  &kp ENTER
+&mt LEFT_SHIFT Z  &kp X            &kp C             &kp V             &kp B            &kp N            &kp M              &kp COMMA         &kp PERIOD            &mt RIGHT_SHIFT MINUS
+&kp LEFT_SHIFT    &kp LCTRL        &kp LEFT_ALT      &TL_L 2 ENTER     &kp SPACE        &kp TAB          &TL_R 7 BACKSPACE  &lt 6 ENTER       &kp RIGHT_SHIFT       &lt 7 ESCAPE
+                                                                                        &mkp MB1         &mkp MB2
             >;
 
             sensor-bindings = <&rsr_scroll_ud &rsr_scroll_lr>;
