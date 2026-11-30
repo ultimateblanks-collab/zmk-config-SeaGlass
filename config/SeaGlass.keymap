@@ -304,6 +304,160 @@
 
             label = "SALTESC";
         };
+
+        altF3: altF3 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LEFT_ALT>,
+                <&macro_wait_time 80>,
+                <&kp F3>,
+                <&macro_release>,
+                <&kp F3 &kp LEFT_ALT>;
+
+            label = "ALTF3";
+        };
+
+        altF4: altF4 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LEFT_ALT>,
+                <&macro_wait_time 80>,
+                <&kp F4>,
+                <&macro_release>,
+                <&kp F4 &kp LEFT_ALT>;
+
+            label = "ALTF4";
+        };
+
+        altF11: altF11 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LEFT_ALT>,
+                <&macro_wait_time 80>,
+                <&kp F11>,
+                <&macro_release>,
+                <&kp F11 &kp LEFT_ALT>;
+
+            label = "ALTF11";
+        };
+
+        ctrlMINUS: ctrlMINUS {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LCTRL>,
+                <&macro_wait_time 80>,
+                <&kp KP_MINUS>,
+                <&macro_release>,
+                <&kp KP_MINUS &kp LCTRL>;
+
+            label = "CTRLMINUS";
+        };
+
+        ctrlPLUS: ctrlPLUS {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LCTRL>,
+                <&macro_wait_time 80>,
+                <&kp KP_PLUS>,
+                <&macro_release>,
+                <&kp KP_PLUS &kp LCTRL>;
+
+            label = "CTRLPLUS";
+        };
+
+        winTAB: winTAB {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LWIN>,
+                <&macro_wait_time 80>,
+                <&kp TAB>,
+                <&macro_release>,
+                <&kp TAB &kp LWIN>;
+
+            label = "WINTAB";
+        };
+
+        winshiftT: winshiftT {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LWIN &kp LSHFT>,
+                <&macro_wait_time 80>,
+                <&kp T>,
+                <&macro_release>,
+                <&kp T &kp LWIN &kp LSHFT>;
+
+            label = "WINSHIFTT";
+        };
+
+        shiftHOME: shiftHOME {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LSHFT>,
+                <&macro_wait_time 80>,
+                <&kp HOME>,
+                <&macro_release>,
+                <&kp HOME &kp LSHFT>;
+
+            label = "SHIFTHOME";
+        };
+
+        shiftEND: shiftEND {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LSHFT>,
+                <&macro_wait_time 80>,
+                <&kp END>,
+                <&macro_release>,
+                <&kp END &kp LSHFT>;
+
+            label = "SHIFTEND";
+        };
+
+        ctrlHOME: ctrlHOME {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LCTRL>,
+                <&macro_wait_time 80>,
+                <&kp HOME>,
+                <&macro_release>,
+                <&kp HOME &kp LCTRL>;
+
+            label = "CTRLHOME";
+        };
+
+        ctrlEND: ctrlEND {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LCTRL>,
+                <&macro_wait_time 80>,
+                <&kp END>,
+                <&macro_release>,
+                <&kp END &kp LCTRL>;
+
+            label = "CTRLEND";
+        };
     };
 
     behaviors {
@@ -469,7 +623,7 @@
 &kp Q         &kp W            &kp E             &kp R             &kp T            &kp Y              &kp U              &kp I             &kp O                 &kt P
 &kp A         &L_TLHRM LALT S  &L_TLHRM LCTRL D  &L_TLHRM LSHFT F  &L_TLHRM LWIN G  &R_TLHRM RWIN H    &R_TLHRM RSHFT J   &R_TLHRM RCTRL K  &R_TLHRM RIGHT_ALT L  &mius
 &kp Z         &kp X            &kp C             &kp V             &kp B            &kp N              &kp M              &kp COMMA         &kp PERIOD            &slpl
-&kp LEFT_ALT  &kp PG_UP        &kp ESCAPE        &TL_L 2 ENTER     &TM_L LSHFT TAB  &TM_R LSHFT SPACE  &TL_R 7 BACKSPACE  &kp DELETE        &kp PAGE_DOWN         &kp RCTRL
+&kp LEFT_ALT  &kp PG_UP        &TL_L 3 ESCAPE    &TL_L 2 ENTER     &TM_L LSHFT TAB  &TM_R LSHFT SPACE  &TL_R 7 BACKSPACE  &kp DELETE        &kp PAGE_DOWN         &kp RCTRL
                                                                                     &mkp MB1           &mkp MB2
             >;
 
@@ -488,31 +642,31 @@
 
         NUM {
             bindings = <
-&kp F11  &kp F12  &trans  &trans  &trans   &kp N7         &kp N7        &kp N8      &kp N9  &kp MINUS
-&kp F6   &kp F7   &kp F8  &kp F9  &kp F10  &kp NUMBER_4   &kp N4        &kp N5      &kp N6  &kp SLASH
-&kp F1   &kp F2   &kp F3  &kp F4  &kp F5   &kp NUMBER_1   &kp N1        &kp N2      &kp N3  &kp COLON
-&trans   &trans   &trans  &trans  &trans   &kp BACKSPACE  &kp NUMBER_0  &kp PERIOD  &trans  &trans
-                                           &mkp MB1       &mkp MB2
+&none  &none  &none  &none  &none  &kp INT_YEN    &kp N7        &kp N8      &kp N9  &kp BACKSPACE
+&mo 3  &none  &none  &none  &mo 4  &dollar        &kp N4        &kp N5      &kp N6  &kp ENTER
+&none  &none  &none  &none  &none  &kp NUMBER_1   &kp N1        &kp N2      &kp N3  &kp TAB
+&none  &none  &none  &none  &none  &kp BACKSPACE  &kp NUMBER_0  &kp PERIOD  &none   &none
+                                   &mkp MB1       &mkp MB2
             >;
         };
 
-        ARROW {
+        FUNCTION {
             bindings = <
-&trans                      &mkp MB4                &kp LG(LA(UP_ARROW))  &mkp MB5                 &trans                       &kp LG(LEFT_ARROW)  &kp LA(LEFT_ARROW)  &kp UP_ARROW    &kp RA(RIGHT_ARROW)  &kp RG(RIGHT_ARROW)
-&kp LA(LG(LC(LEFT_ARROW)))  &kp LA(LG(LEFT_ARROW))  &kp LA(LG(F))         &kp RG(RA(RIGHT_ARROW))  &kp RA(RC(RG(RIGHT_ARROW)))  &kp LC(LS(TAB))     &kp LEFT_ARROW      &kp DOWN_ARROW  &kp RIGHT_ARROW      &kp RC(TAB)
-&trans                      &kp LG(LS(LEFT_ARROW))  &kp LG(LA(DOWN))      &kp LG(LS(RIGHT_ARROW))  &trans                       &trans              &trans              &trans          &trans               &trans
-&trans                      &trans                  &trans                &trans                   &trans                       &trans              &trans              &kp BACKSPACE   &trans               &trans
-                                                                                                                                &mkp MB1            &mkp MB2
+&none  &none  &none  &none  &none  &kp PAUSE_BREAK  &kp F7    &kp F8         &kp F9  &kp F10
+&none  &none  &none  &none  &none  &altF4           &kp F4    &kp F5         &kp F6  &kp F12
+&none  &none  &none  &none  &none  &altF11          &kp F11   &kp F2         &kp F3  &altF3
+&none  &none  &none  &none  &none  &none            &none     &kp BACKSPACE  &none   &none
+                                   &mkp MB1         &mkp MB2
             >;
         };
 
-        MOUSE {
+        MATH {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans    &trans    &trans    &trans    &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &mkp MB1  &mkp MB3  &mkp MB2  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans    &trans    &trans    &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans    &trans    &trans    &trans
-                                        &mkp MB1  &mkp MB2
+&none  &none  &none  &none  &none  &none     &none     &none      &none  &none
+&none  &none  &none  &none  &none  &none     &aster    &kp SLASH  &none  &eql
+&none  &none  &none  &none  &none  &none     &plus     &kp MINUS  &none  &none
+&none  &none  &none  &none  &none  &none     &none     &none      &none  &none
+                                   &mkp MB1  &mkp MB2
             >;
         };
 
@@ -538,11 +692,11 @@
 
         SCROLL {
             bindings = <
-&none  &ctPGUP         &kp UP_ARROW    &ctPGDN    &none  &none     &none      &none      &none         &none
-&none  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT  &none  &kp LWIN  &kp LSHFT  &kp LCTRL  &kp LEFT_ALT  &none
-&none  &none           &none           &none      &none  &none     &none      &none      &none         &none
-&none  &none           &saltESC        &altESC    &none  &none     &none      &none      &none         &none
-                                                         &mkp MB4  &mkp MB5
+&none            &ctPGUP         &kp UP_ARROW    &ctPGDN    &none               &none       &shiftHOME  &ctrlHOME  &none         &none
+&kp HOME         &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT  &kp END             &kp LWIN    &kp LSHFT   &kp LCTRL  &kp LEFT_ALT  &none
+&kp PRINTSCREEN  &ctrlMINUS      &winTAB         &ctrlPLUS  &kp K_CONTEXT_MENU  &winshiftT  &shiftEND   &ctrlEND   &none         &none
+&none            &none           &saltESC        &altESC    &none               &none       &none       &none      &none         &none
+                                                                                &mkp MB4    &mkp MB5
             >;
         };
     };
