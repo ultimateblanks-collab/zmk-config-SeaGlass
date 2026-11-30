@@ -458,6 +458,20 @@
 
             label = "CTRLEND";
         };
+
+        laltPSC: laltPSC {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LEFT_ALT>,
+                <&macro_wait_time 80>,
+                <&kp PRINTSCREEN>,
+                <&macro_release>,
+                <&kp PRINTSCREEN &kp LEFT_ALT>;
+
+            label = "LALTPSC";
+        };
     };
 
     behaviors {
@@ -694,7 +708,7 @@
             bindings = <
 &none            &ctPGUP         &kp UP_ARROW    &ctPGDN    &none               &none       &shiftHOME  &ctrlHOME  &none         &none
 &kp HOME         &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT  &kp END             &kp LWIN    &kp LSHFT   &kp LCTRL  &kp LEFT_ALT  &none
-&kp PRINTSCREEN  &ctrlMINUS      &winTAB         &ctrlPLUS  &kp K_CONTEXT_MENU  &winshiftT  &shiftEND   &ctrlEND   &none         &none
+&kp PRINTSCREEN  &ctrlMINUS      &winTAB         &ctrlPLUS  &kp K_CONTEXT_MENU  &winshiftT  &shiftEND   &ctrlEND   &laltPSC      &none
 &none            &none           &saltESC        &altESC    &none               &none       &none       &none      &none         &none
                                                                                 &mkp MB4    &mkp MB5
             >;
