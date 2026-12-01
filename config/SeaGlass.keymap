@@ -487,15 +487,15 @@
         rsr_scroll_ud: rsr_scroll_ud {
             compatible = "zmk,behavior-runtime-sensor-rotate";
             #sensor-binding-cells = <0>;
-            tap-ms = <20>;
-            cw-binding = <&msc SCRL_UP>;
-            ccw-binding = <&msc SCRL_DOWN>;
+            tap-ms = <50>;
+            cw-binding = <&msc SCRL_DOWN>;
+            ccw-binding = <&msc SCRL_UP>;
         };
 
         rsr_scroll_lr: rsr_scroll_lr {
             compatible = "zmk,behavior-runtime-sensor-rotate";
             #sensor-binding-cells = <0>;
-            tap-ms = <20>;
+            tap-ms = <50>;
             cw-binding = <&msc SCRL_RIGHT>;
             ccw-binding = <&msc SCRL_LEFT>;
         };
