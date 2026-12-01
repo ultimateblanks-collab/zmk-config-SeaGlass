@@ -634,7 +634,7 @@
 
         default_layer {
             bindings = <
-&kp Q         &kp W            &kp E             &kp R             &kp T            &kp Y              &kp U              &kp I             &kp O                 &kp P
+&kp Q         &kp W            &kp E             &kp R             &kp T            &kp Y              &kp U              &kp I             &kp O                 &TL_R 7 P
 &kp A         &L_TLHRM LALT S  &L_TLHRM LCTRL D  &L_TLHRM LSHFT F  &L_TLHRM LWIN G  &R_TLHRM RWIN H    &R_TLHRM RSHFT J   &R_TLHRM RCTRL K  &R_TLHRM RIGHT_ALT L  &mius
 &kp Z         &kp X            &kp C             &kp V             &kp B            &kp N              &kp M              &kp COMMA         &kp PERIOD            &slpl
 &kp LEFT_ALT  &kp PG_UP        &TL_L 3 ESCAPE    &TL_L 2 ENTER     &TM_L LSHFT TAB  &TM_R LSHFT SPACE  &TL_R 7 BACKSPACE  &kp DELETE        &kp PAGE_DOWN         &kp RCTRL
