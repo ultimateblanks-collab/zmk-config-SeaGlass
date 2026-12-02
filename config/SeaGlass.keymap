@@ -650,11 +650,11 @@
 
         NUM {
             bindings = <
-&none  &none  &none  &none  &none  &kp INT_YEN    &kp N7        &kp N8      &kp N9  &kp BACKSPACE
-&mo 3  &none  &none  &none  &mo 4  &dollar        &kp N4        &kp N5      &kp N6  &kp ENTER
-&none  &none  &none  &none  &none  &kp NUMBER_1   &kp N1        &kp N2      &kp N3  &kp TAB
-&none  &none  &none  &none  &none  &kp BACKSPACE  &kp NUMBER_0  &kp PERIOD  &none   &none
-                                   &mkp MB1       &mkp MB2
+&none  &none  &none  &none  &none  &kp INT_YEN  &kp N7      &kp N8  &kp N9  &kp BACKSPACE
+&mo 3  &none  &none  &none  &mo 4  &dollar      &kp N4      &kp N5  &kp N6  &kp ENTER
+&none  &none  &none  &none  &none  &none        &kp N1      &kp N2  &kp N3  &kp TAB
+&none  &none  &none  &none  &none  &kp N0       &kp PERIOD  &none   &none   &none
+                                   &mkp MB1     &mkp MB2
             >;
         };
 
