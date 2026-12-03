@@ -1,5 +1,4 @@
 #include "SeaGlass.dtsi"
-#include <behaviors/battery_history_request.dtsi>
 
 &kscan_matrix {
         col-gpios

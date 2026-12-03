@@ -1,5 +1,3 @@
-#include <behaviors/runtime-sensor-rotate.dtsi>
-#include <behaviors/runtime_macro.dtsi>
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/bt.h>
 #include <dt-bindings/zmk/keys.h>
@@ -20,17 +18,6 @@
 };
 
 / {
-    runtime_combo_defaults {
-        compatible = "cormoran,runtime-combo-defaults";
-
-        middle-click {
-            slot = <0>;
-            bindings = <&mkp MB3>;
-            key-positions = <40 41>;
-            display-name = "Middle Click";
-        };
-    };
-
     macros {
         to_layer_0: to_layer_0 {
             compatible = "zmk,behavior-macro-one-param";
@@ -484,20 +471,18 @@
             tapping-term-ms = <200>;
         };
 
-        rsr_scroll_ud: rsr_scroll_ud {
-            compatible = "zmk,behavior-runtime-sensor-rotate";
+        sr_scroll_ud: sr_scroll_ud {
+            compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
             tap-ms = <50>;
-            cw-binding = <&msc SCRL_DOWN>;
-            ccw-binding = <&msc SCRL_UP>;
+            bindings = <&msc SCRL_DOWN>, <&msc SCRL_UP>;
         };
 
-        rsr_scroll_lr: rsr_scroll_lr {
-            compatible = "zmk,behavior-runtime-sensor-rotate";
+        sr_scroll_lr: sr_scroll_lr {
+            compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
             tap-ms = <50>;
-            cw-binding = <&msc SCRL_RIGHT>;
-            ccw-binding = <&msc SCRL_LEFT>;
+            bindings = <&msc SCRL_RIGHT>, <&msc SCRL_LEFT>;
         };
 
         TL_R: TL_R {
@@ -631,6 +616,11 @@
             bindings = <&sk LSHFT>;
             key-positions = <35 34>;
         };
+
+        middle_click {
+            bindings = <&mkp MB3>;
+            key-positions = <40 41>;
+        };
     };
 
     keymap {
@@ -645,7 +635,7 @@
                                                                                     &mkp MB1           &mkp MB2
             >;
 
-            sensor-bindings = <&rsr_scroll_ud &rsr_scroll_lr>;
+            sensor-bindings = <&sr_scroll_ud &sr_scroll_lr>;
         };
 
         NUM {
