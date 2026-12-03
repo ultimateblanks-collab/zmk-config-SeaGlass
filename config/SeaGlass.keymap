@@ -744,7 +744,7 @@
                                                                                     &mkp MB1           &mkp MB2
             >;
 
-            sensor-bindings = <&sr_scroll_ud &sr_scroll_lr>;
+            sensor-bindings = <&rsr_scroll_ud &rsr_scroll_lr>;
         };
 
         NUM {
