@@ -16,7 +16,8 @@ manifest:
       import: app/west.yml
     - name: zmk-pmw3610-driver
       remote: ultimateblanks-collab
-      revision: main
+      # Zephyr 4.1 標準ドライバとのcompatible衝突を避けたブランチ
+      revision: zephyr-4.1-compat
     - name: zmk-rgbled-widget
       remote: caksoylar
       revision: main
