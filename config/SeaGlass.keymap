@@ -513,7 +513,6 @@
             bindings = <&msc SCRL_RIGHT>, <&msc SCRL_LEFT>;
         };
 
-
         TL_R: TL_R {
             compatible = "zmk,behavior-hold-tap";
             label = "TL_R";
@@ -730,6 +729,16 @@
             bindings = <&excl>;
             key-positions = <11 21>;
         };
+
+        lalt {
+            bindings = <&kp LEFT_ALT>;
+            key-positions = <11 12>;
+        };
+
+        lctrl {
+            bindings = <&kp LCTRL>;
+            key-positions = <12 13>;
+        };
     };
 
     keymap {
@@ -743,15 +752,17 @@
 &kp LEFT_ALT  &kp PG_UP        &TL_L 3 ESCAPE    &TM_L LSHFT TAB   &TL_L 1 ENTER    &TL_R 7 BACKSPACE  &TM_R LSHFT SPACE  &kp DELETE        &kp PAGE_DOWN         &kp RCTRL
                                                                                     &mkp MB1           &mkp MB2
             >;
+
+            sensor-bindings = <&sr_scroll_ud>, <&sr_scroll_lr>;
         };
 
         NUM {
             bindings = <
-&none  &none  &none  &none  &none  &kp KP_NUMLOCK  &kp N7      &kp N8     &kp N9  &kp BACKSPACE
-&none  &none  &mo 3  &mo 4  &none  &none           &kp N4      &kp N5     &kp N6  &kp ENTER
-&none  &none  &none  &none  &none  &none           &kp N1      &kp N2     &kp N3  &kp TAB
-&none  &none  &none  &none  &none  &kp N0          &kp PERIOD  &kp COMMA  &none   &none
-                                   &mkp MB1        &mkp MB2
+&none  &none  &none  &none  &none  &kp INTERNATIONAL_3  &kp N7      &kp N8     &kp N9  &kp BACKSPACE
+&none  &none  &mo 3  &mo 4  &none  &dollar              &kp N4      &kp N5     &kp N6  &kp ENTER
+&none  &none  &none  &none  &none  &kp KP_NUMLOCK       &kp N1      &kp N2     &kp N3  &kp TAB
+&none  &none  &none  &none  &none  &kp N0               &kp PERIOD  &kp COMMA  &none   &none
+                                   &mkp MB1             &mkp MB2
             >;
         };
 
@@ -810,7 +821,7 @@
 &none            &ctPGUP         &kp UP_ARROW    &ctPGDN    &none               &none       &shiftHOME  &ctrlHOME  &none         &none
 &kp HOME         &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT  &kp END             &kp LWIN    &kp LSHFT   &kp LCTRL  &kp LEFT_ALT  &none
 &kp PRINTSCREEN  &ctrlMINUS      &winTAB         &ctrlPLUS  &kp K_CONTEXT_MENU  &winshiftT  &shiftEND   &ctrlEND   &laltPSC      &none
-&none            &none           &saltESC        &saltESC   &altESC             &none       &none       &none      &none         &none
+&none            &kp LCTRL       &kp LEFT_ALT    &saltESC   &altESC             &none       &none       &none      &none         &none
                                                                                 &mkp MB4    &mkp MB5
             >;
         };
