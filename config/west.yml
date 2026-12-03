@@ -2,6 +2,8 @@ manifest:
   remotes:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
+    - name: badjeff
+      url-base: https://github.com/badjeff
     - name: caksoylar
       url-base: https://github.com/caksoylar
     - name: 4mplelab
@@ -12,6 +14,10 @@ manifest:
       # 2026-11-28 時点の main（Zephyr 4.1 / xiao_ble//zmk 対応）に固定
       revision: 08a86e6690e06399334f8f52eca558ff12a09fbd
       import: app/west.yml
+    - name: zmk-pmw3610-driver
+      remote: badjeff
+      # 2026-04-16 時点の main（compatible: pixart,pmw3610-alt）に固定
+      revision: 44b4a76b74d293a93cec4ccb7e04cb8d29c10f93
     - name: zmk-rgbled-widget
       remote: caksoylar
       revision: main
