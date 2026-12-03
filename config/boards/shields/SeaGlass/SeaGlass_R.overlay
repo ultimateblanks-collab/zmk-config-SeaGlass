@@ -95,11 +95,9 @@
         reg = <0>;
         spi-max-frequency = <2000000>;
         motion-gpios = <&gpio1 15 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>;
-        /* センサーのX/Yを入れ替えて出力し、両軸を反転（向き調整） */
+        /* センサーのX/Yを入れ替えて出力（向き調整）。実機確認で両軸とも反転は不要 */
         zephyr,axis-x = <INPUT_REL_Y>;
         zephyr,axis-y = <INPUT_REL_X>;
-        invert-x;
-        invert-y;
         /* 200刻み。旧設定の900は実質800 */
         res-cpi = <800>;
         smart-mode;
