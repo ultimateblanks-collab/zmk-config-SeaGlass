@@ -459,6 +459,34 @@
 
             label = "LALTPSC";
         };
+
+        l_chukakko: l_chukakko {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LSHFT>,
+                <&macro_wait_time 80>,
+                <&kp RBKT>,
+                <&macro_release>,
+                <&kp RBKT &kp LSHFT>;
+
+            label = "L_CHUKAKKO";
+        };
+
+        r_chukakko: r_chukakko {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&macro_press>,
+                <&kp LSHFT>,
+                <&macro_wait_time 80>,
+                <&kp NUHS>,
+                <&macro_release>,
+                <&kp NUHS &kp LSHFT>;
+
+            label = "R_CHUKAKKO";
+        };
     };
 
     behaviors {
@@ -471,18 +499,20 @@
             tapping-term-ms = <200>;
         };
 
-        sr_scroll_ud: sr_scroll_ud {
-            compatible = "zmk,behavior-sensor-rotate";
+        rsr_scroll_ud: rsr_scroll_ud {
+            compatible = "zmk,behavior-runtime-sensor-rotate";
             #sensor-binding-cells = <0>;
             tap-ms = <50>;
-            bindings = <&msc SCRL_DOWN>, <&msc SCRL_UP>;
+            cw-binding = <&msc SCRL_DOWN>;
+            ccw-binding = <&msc SCRL_UP>;
         };
 
-        sr_scroll_lr: sr_scroll_lr {
-            compatible = "zmk,behavior-sensor-rotate";
+        rsr_scroll_lr: rsr_scroll_lr {
+            compatible = "zmk,behavior-runtime-sensor-rotate";
             #sensor-binding-cells = <0>;
             tap-ms = <50>;
-            bindings = <&msc SCRL_RIGHT>, <&msc SCRL_LEFT>;
+            cw-binding = <&msc SCRL_RIGHT>;
+            ccw-binding = <&msc SCRL_LEFT>;
         };
 
         TL_R: TL_R {
@@ -617,12 +647,91 @@
             key-positions = <35 34>;
         };
 
-        middle_click {
-            bindings = <&mkp MB3>;
-            key-positions = <40 41>;
+        lk {
+            bindings = <&l_kakko>;
+            key-positions = <3 13>;
+        };
+
+        rk {
+            bindings = <&r_kakko>;
+            key-positions = <6 16>;
+        };
+
+        l_kaku {
+            bindings = <&kp RBKT>;
+            key-positions = <2 12>;
+        };
+
+        r_kaku {
+            bindings = <&kp NUHS>;
+            key-positions = <7 17>;
+        };
+
+        l_chuk {
+            bindings = <&l_chukakko>;
+            key-positions = <1 11>;
+        };
+
+        r_chuk {
+            bindings = <&r_chukakko>;
+            key-positions = <8 18>;
+        };
+
+        dq {
+            bindings = <&dq>;
+            key-positions = <16 17>;
+        };
+
+        sq {
+            bindings = <&sq>;
+            key-positions = <17 18>;
+        };
+
+        yen {
+            bindings = <&kp INTERNATIONAL_3>;
+            key-positions = <5 15>;
+        };
+
+        dollar {
+            bindings = <&dollar>;
+            key-positions = <15 25>;
+        };
+
+        semi {
+            bindings = <&kp SEMI>;
+            key-positions = <17 27>;
+        };
+
+        coron {
+            bindings = <&kp APOSTROPHE>;
+            key-positions = <18 28>;
+        };
+
+        anp {
+            bindings = <&anp>;
+            key-positions = <16 26>;
+        };
+
+        percent {
+            bindings = <&percent>;
+            key-positions = <4 14>;
+        };
+
+        hut {
+            bindings = <&kp EQUAL>;
+            key-positions = <14 24>;
+        };
+
+        at {
+            bindings = <&kp LBKT>;
+            key-positions = <13 23>;
+        };
+
+        exc {
+            bindings = <&excl>;
+            key-positions = <11 21>;
         };
     };
-
     keymap {
         compatible = "zmk,keymap";
 
