@@ -793,7 +793,7 @@
 
         SCROLL {
             bindings = <
-&none            &ctPGUP         &kp UP_ARROW    &ctPGDN    &none               &none       &shiftHOME  &ctrlHOME  &none         &none
+&none            &ctPGUP         &kp UP_ARROW    &ctPGDN    &none               &ctPGUP     &shiftHOME  &ctrlHOME  &none         &ctPGDN
 &kp HOME         &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT  &kp END             &kp LWIN    &kp LSHFT   &kp LCTRL  &kp LEFT_ALT  &none
 &kp PRINTSCREEN  &ctrlMINUS      &winTAB         &ctrlPLUS  &kp K_CONTEXT_MENU  &winshiftT  &shiftEND   &ctrlEND   &laltPSC      &none
 &none            &kp LCTRL       &kp LEFT_ALT    &saltESC   &altESC             &none       &none       &none      &none         &none
