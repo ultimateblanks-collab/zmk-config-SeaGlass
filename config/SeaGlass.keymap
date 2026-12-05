@@ -494,7 +494,7 @@
             bindings =
                 <&macro_press>,
                 <&kp LCTRL>,
-                <&macro_wait_time 80>,
+                <&macro_wait_time 10>,
                 <&kp LEFT_ARROW>,
                 <&macro_release>,
                 <&kp LEFT_ARROW &kp LCTRL>;
@@ -508,7 +508,7 @@
             bindings =
                 <&macro_press>,
                 <&kp LCTRL>,
-                <&macro_wait_time 80>,
+                <&macro_wait_time 10>,
                 <&kp RIGHT>,
                 <&macro_release>,
                 <&kp RIGHT &kp LCTRL>;
