@@ -705,13 +705,13 @@
             key-positions = <11 21>;
         };
 
-        crpgup {
-            bindings = <&ctPGUP>;
+        pgup {
+            bindings = <&kp PG_UP>;
             key-positions = <2 3>;
         };
 
-        ctpgdn {
-            bindings = <&ctPGDN>;
+        pgdn {
+            bindings = <&kp PAGE_DOWN>;
             key-positions = <12 13>;
         };
     };
