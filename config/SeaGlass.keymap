@@ -753,11 +753,11 @@
 
         IME {
             bindings = <
-&none      &none  &none           &none             &none      &none     &none     &none  &none  &none
-&sk LSHFT  &cw    &kp INT_HENKAN  &kp INT_MUHENKAN  &kp GRAVE  &none     &none     &none  &none  &none
-&none      &none  &none           &none             &none      &none     &none     &none  &none  &none
-&none      &none  &none           &none             &none      &none     &none     &none  &none  &none
-                                                               &mkp MB1  &mkp MB2
+&none      &none  &none           &none             &none      &none          &none      &none  &none  &none
+&sk LSHFT  &cw    &kp INT_HENKAN  &kp INT_MUHENKAN  &kp GRAVE  &none          &none      &none  &none  &none
+&none      &none  &none           &none             &none      &none          &none      &none  &none  &none
+&none      &none  &none           &none             &none      &none          &none      &none  &none  &none
+                                                               &kp PAGE_DOWN  &kp PG_UP
             >;
         };
 
