@@ -707,12 +707,22 @@
 
         pgup {
             bindings = <&kp PG_UP>;
-            key-positions = <2 3>;
+            key-positions = <2 1>;
         };
 
         pgdn {
             bindings = <&kp PAGE_DOWN>;
-            key-positions = <12 13>;
+            key-positions = <3 2>;
+        };
+
+        pgup_2 {
+            bindings = <&kp PG_UP>;
+            key-positions = <6 7>;
+        };
+
+        pgdn_2 {
+            bindings = <&kp PAGE_DOWN>;
+            key-positions = <7 8>;
         };
     };
 
