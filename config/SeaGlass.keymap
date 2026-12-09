@@ -837,7 +837,7 @@
 &kp Q      &kp W            &kp E             &kp R             &kp T            &kp Y              &kp U             &kp I             &kp O                 &kp P
 &kp A      &L_TLHRM LALT S  &L_TLHRM LCTRL D  &L_TLHRM LSHFT F  &L_TLHRM LWIN G  &R_TLHRM RWIN H    &R_TLHRM RSHFT J  &R_TLHRM RCTRL K  &R_TLHRM RIGHT_ALT L  &mius
 &kp Z      &kp X            &kp C             &kp V             &kp B            &kp N              &kp M             &kp COMMA         &kp PERIOD            &slpl
-&kp PG_UP  &evalue          &kp ESCAPE        &TL_L 3 SPACE     &TL_L 1 TAB      &TL_R 7 BACKSPACE  &TL_R 2 ENTER     &kp DELETE        &karte                &kp PAGE_DOWN
+&kp PG_UP  &evalue          &kp ESCAPE        &TL_L 3 SPACE     &TL_L 1 TAB      &TL_R 7 BACKSPACE  &TL_R 2 ENTER     &kp DELETE        &karte                &TL_R 7 PAGE_DOWN
                                                                                  &mkp MB1           &mkp MB2
             >;
 
@@ -866,11 +866,11 @@
 
         FUNCTION {
             bindings = <
-&none  &none  &none  &none  &none  &kp PAUSE_BREAK   &kp F7          &kp F8  &kp F9  &kp F10
-&none  &none  &none  &none  &none  &altF4            &kp F4          &kp F5  &kp F6  &kp F12
-&none  &none  &none  &none  &none  &altF11           &kp F11         &kp F2  &kp F3  &altF3
-&none  &none  &none  &none  &none  &cpi CPI_DEC      &cpi CPI_INC    &cpi CPI_RESET  &none   &none
-                                   &mkp MB1          &mkp MB2
+&none  &none  &none  &none  &none  &kp PAUSE_BREAK  &kp F7        &kp F8          &kp F9  &kp F10
+&none  &none  &none  &none  &none  &altF4           &kp F4        &kp F5          &kp F6  &kp F12
+&none  &none  &none  &none  &none  &altF11          &kp F11       &kp F2          &kp F3  &altF3
+&none  &none  &none  &none  &none  &cpi CPI_DEC     &cpi CPI_INC  &cpi CPI_RESET  &none   &none
+                                   &mkp MB1         &mkp MB2
             >;
         };
 
@@ -896,11 +896,11 @@
 
         CONFIG {
             bindings = <
-&bt BT_CLR_ALL  &bt BT_CLR    &trans        &trans        &trans        &trans       &trans          &trans          &trans  &trans
-&trans          &trans        &trans        &trans        &trans        &cpi CPI_DEC &cpi CPI_INC    &cpi CPI_RESET  &trans  &trans
-&trans          &trans        &trans        &trans        &trans        &trans       &trans          &trans  &trans  &trans
-&bt BT_SEL 0    &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4  &bootloader  &studio_unlock  &trans  &trans  &trans
-                                                                        &kp LANG2    &kp LANG1
+&bt BT_CLR_ALL  &bt BT_CLR    &trans        &trans        &trans        &trans        &trans          &trans          &trans  &trans
+&trans          &trans        &trans        &trans        &trans        &cpi CPI_DEC  &cpi CPI_INC    &cpi CPI_RESET  &trans  &trans
+&trans          &trans        &trans        &trans        &trans        &trans        &trans          &trans          &trans  &trans
+&bt BT_SEL 0    &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4  &bootloader   &studio_unlock  &trans          &trans  &trans
+                                                                        &kp LANG2     &kp LANG1
             >;
         };
 
