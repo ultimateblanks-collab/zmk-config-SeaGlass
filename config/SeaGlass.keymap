@@ -811,24 +811,19 @@
             key-positions = <11 21>;
         };
 
-        pgup {
-            bindings = <&kp PG_UP>;
-            key-positions = <2 1>;
+        mb3 {
+            bindings = <&mkp MB3>;
+            key-positions = <40 41>;
         };
 
-        pgdn {
-            bindings = <&kp PAGE_DOWN>;
-            key-positions = <3 2>;
+        lalt {
+            bindings = <&kp LEFT_ALT>;
+            key-positions = <11 12>;
         };
 
-        pgup_2 {
-            bindings = <&kp PG_UP>;
-            key-positions = <6 7>;
-        };
-
-        pgdn_2 {
-            bindings = <&kp PAGE_DOWN>;
-            key-positions = <7 8>;
+        lctrl {
+            bindings = <&kp LCTRL>;
+            key-positions = <12 13>;
         };
     };
 
@@ -837,11 +832,11 @@
 
         default_layer {
             bindings = <
-&kp Q         &kp W            &kp E             &kp R             &kp T            &kp Y              &kp U             &kp I             &kp O                 &kp P
-&kp A         &L_TLHRM LALT S  &L_TLHRM LCTRL D  &L_TLHRM LSHFT F  &L_TLHRM LWIN G  &R_TLHRM RWIN H    &R_TLHRM RSHFT J  &R_TLHRM RCTRL K  &R_TLHRM RIGHT_ALT L  &mius
-&kp Z         &kp X            &kp C             &kp V             &kp B            &kp N              &kp M             &kp COMMA         &kp PERIOD            &slpl
-&kp LEFT_ALT  &kp PG_UP        &kp ESCAPE        &TL_L 3 SPACE     &TL_L 1 TAB      &TL_R 7 BACKSPACE  &TL_R 2 ENTER     &kp DELETE        &kp PAGE_DOWN         &kp RCTRL
-                                                                                    &mkp MB1           &mkp MB2
+&kp Q      &kp W            &kp E             &kp R             &kp T            &kp Y              &kp U             &kp I             &kp O                 &kp P
+&kp A      &L_TLHRM LALT S  &L_TLHRM LCTRL D  &L_TLHRM LSHFT F  &L_TLHRM LWIN G  &R_TLHRM RWIN H    &R_TLHRM RSHFT J  &R_TLHRM RCTRL K  &R_TLHRM RIGHT_ALT L  &mius
+&kp Z      &kp X            &kp C             &kp V             &kp B            &kp N              &kp M             &kp COMMA         &kp PERIOD            &slpl
+&kp PG_UP  &evalue          &kp ESCAPE        &TL_L 3 SPACE     &TL_L 1 TAB      &TL_R 7 BACKSPACE  &TL_R 2 ENTER     &kp DELETE        &karte                &kp PAGE_DOWN
+                                                                                 &mkp MB1           &mkp MB2
             >;
 
             sensor-bindings = <&sr_scroll_ud>, <&sr_scroll_lr>;
