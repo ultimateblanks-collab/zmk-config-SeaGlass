@@ -834,11 +834,11 @@
 
         default_layer {
             bindings = <
-&kp Q      &kp W            &kp E             &kp R             &kp T            &kp Y              &kp U             &kp I             &kp O                 &kp P
-&kp A      &L_TLHRM LALT S  &L_TLHRM LCTRL D  &L_TLHRM LSHFT F  &L_TLHRM LWIN G  &R_TLHRM RWIN H    &R_TLHRM RSHFT J  &R_TLHRM RCTRL K  &R_TLHRM RIGHT_ALT L  &mius
-&kp Z      &kp X            &kp C             &kp V             &kp B            &kp N              &kp M             &kp COMMA         &kp PERIOD            &slpl
-&kp PG_UP  &evalue          &kp ESCAPE        &TL_L 3 SPACE     &TL_L 1 TAB      &TL_R 7 BACKSPACE  &TL_R 2 ENTER     &kp DELETE        &karte                &TL_R 7 PAGE_DOWN
-                                                                                 &mkp MB1           &mkp MB2
+&kp Q      &kp W            &kp E             &kp R             &kp T            &kp Y            &kp U              &kp I             &kp O                 &kp P
+&kp A      &L_TLHRM LALT S  &L_TLHRM LCTRL D  &L_TLHRM LSHFT F  &L_TLHRM LWIN G  &R_TLHRM RWIN H  &R_TLHRM RSHFT J   &R_TLHRM RCTRL K  &R_TLHRM RIGHT_ALT L  &mius
+&kp Z      &kp X            &kp C             &kp V             &kp B            &kp N            &kp M              &kp COMMA         &kp PERIOD            &slpl
+&kp PG_UP  &evalue          &kp ESCAPE        &TL_L 3 SPACE     &TL_L 1 TAB      &TL_R 7 ENTER    &TL_R 2 BACKSPACE  &kp DELETE        &karte                &TL_R 7 PAGE_DOWN
+                                                                                 &mkp MB1         &mkp MB2
             >;
 
             sensor-bindings = <&sr_scroll_ud>, <&sr_scroll_lr>;
