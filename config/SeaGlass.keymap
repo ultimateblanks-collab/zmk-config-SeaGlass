@@ -710,18 +710,18 @@
             hold-trigger-key-positions = <0 1 2 3 4 10 11 12 13 14 20 21 22 23 24 30 31 32 33 34>;
         };
 
-        ctrlLEFT_RIGHT: ctrlLEFT_RIGHT {
+        LEFT_RIGHT: LEFT_RIGHT {
             compatible = "zmk,behavior-sensor-rotate-var";
-            label = "CTRLLEFT_RIGHT";
+            label = "LEFT_RIGHT";
             #sensor-binding-cells = <2>;
-            bindings = <&ctrlLEFT>, <&ctrlRIGHT>;
+            bindings = <&kp>, <&kp>;
         };
 
-        ctrlUP_DOWN: ctrlUP_DOWN {
+        UP_DOWN: UP_DOWN {
             compatible = "zmk,behavior-sensor-rotate-var";
-            label = "CTRLUP_DOWN";
+            label = "UP_DOWN";
             #sensor-binding-cells = <2>;
-            bindings = <&ctrlUP>, <&ctrlDOWN>;
+            bindings = <&kp>, <&kp>;
         };
     };
 
@@ -913,7 +913,9 @@
                                                                                    &mkp MB4    &mkp MB5
             >;
 
-            sensor-bindings = <&ctrlLEFT_RIGHT 0 0>, <&ctrlUP_DOWN 0 0>;
+            sensor-bindings =
+                <&LEFT_RIGHT LEFT_ARROW RIGHT_ARROW>,
+                <&UP_DOWN UP_ARROW DOWN_ARROW>;
         };
     };
 };
