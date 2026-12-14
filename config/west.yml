@@ -6,11 +6,7 @@ manifest:
       url-base: https://github.com/badjeff
     - name: caksoylar
       url-base: https://github.com/caksoylar
-    - name: 4mplelab
-      url-base: https://github.com/4mplelab
-    - name: ultimateblanks-collab
-      url-base: https://github.com/ultimateblanks-collab
-      
+
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -24,8 +20,5 @@ manifest:
     - name: zmk-rgbled-widget
       remote: caksoylar
       revision: main
-    - name: zmk-feature-charge-indicator
-      remote: ultimateblanks-collab
-      revision: fix/chg-handler-no-sleep
   self:
     path: config
