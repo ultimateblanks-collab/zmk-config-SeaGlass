@@ -26,6 +26,6 @@ manifest:
       revision: main
     - name: zmk-feature-charge-indicator
       remote: ultimateblanks-collab
-      revision: main
+      revision: fix/chg-handler-no-sleep
   self:
     path: config
