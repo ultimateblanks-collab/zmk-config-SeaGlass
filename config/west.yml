@@ -8,6 +8,9 @@ manifest:
       url-base: https://github.com/caksoylar
     - name: 4mplelab
       url-base: https://github.com/4mplelab
+    - name: ultimateblanks-collab
+      url-base: https://github.com/ultimateblanks-collab
+      
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -22,7 +25,7 @@ manifest:
       remote: caksoylar
       revision: main
     - name: zmk-feature-charge-indicator
-      remote: 4mplelab
+      remote: ultimateblanks-collab
       revision: main
   self:
     path: config
