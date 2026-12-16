@@ -849,10 +849,10 @@
 
         IME {
             bindings = <
-&none      &none  &none           &none             &none      &none   &none    &none  &none  &none
-&sk LSHFT  &cw    &kp INT_HENKAN  &kp INT_MUHENKAN  &kp GRAVE  &none   &none    &none  &none  &none
-&none      &none  &none           &none             &none      &none   &none    &none  &none  &none
-&none      &none  &kp LEFT_WIN    &kp LEFT_ALT      &kp LCTRL  &none   &none    &none  &none  &none
+&none      &none  &none           &none             &none      &none   &none    &none  &none        &none
+&sk LSHFT  &cw    &kp INT_HENKAN  &kp INT_MUHENKAN  &kp GRAVE  &none   &none    &none  &none        &none
+&none      &none  &none           &none             &none      &none   &none    &none  &none        &none
+&none      &none  &kp LEFT_WIN    &kp LEFT_ALT      &kp LCTRL  &none   &none    &none  &bootloader  &none
                                                                &karte  &evalue
             >;
         };
