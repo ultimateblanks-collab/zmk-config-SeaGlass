@@ -899,11 +899,11 @@
 
         SCROLL {
             bindings = <
-&ctPGUP          &saltESC        &kp UP_ARROW    &altESC       &ctPGDN             &ctPGUP     &shiftHOME  &ctrlHOME  &none         &ctPGDN
-&kp HOME         &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT     &kp END             &kp LWIN    &kp LSHFT   &kp LCTRL  &kp LEFT_ALT  &none
-&kp PRINTSCREEN  &ctrlMINUS      &winTAB         &ctrlPLUS     &kp K_CONTEXT_MENU  &winshiftT  &shiftEND   &ctrlEND   &laltPSC      &none
-&none            &saltESC        &altESC         &kp LEFT_ALT  &kp LCTRL           &none       &none       &none      &none         &none
-                                                                                   &mkp MB4    &mkp MB5
+&ctPGUP          &saltESC        &kp UP_ARROW    &altESC         &ctPGDN             &ctPGUP     &shiftHOME  &ctrlHOME  &none         &ctPGDN
+&kp HOME         &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT       &kp END             &kp LWIN    &kp LSHFT   &kp LCTRL  &kp LEFT_ALT  &none
+&kp PRINTSCREEN  &ctrlMINUS      &winTAB         &ctrlPLUS       &kp K_CONTEXT_MENU  &winshiftT  &shiftEND   &ctrlEND   &laltPSC      &none
+&none            &saltESC        &altESC         &msc SCRL_LEFT  &msc SCRL_RIGHT     &none       &none       &none      &none         &none
+                                                                                     &mkp MB4    &mkp MB5
             >;
 
             sensor-bindings =
