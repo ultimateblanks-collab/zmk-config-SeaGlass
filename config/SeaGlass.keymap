@@ -716,20 +716,6 @@
             #binding-cells = <0>;
             bindings = <&none>, <&none>, <&bootloader>;
         };
-
-        IME: IME {
-            compatible = "zmk,behavior-tap-dance";
-            label = "IME";
-            #binding-cells = <0>;
-            bindings = <&kp INT_MUHENKAN>, <&kp INT_HENKAN>;
-        };
-
-        OSM_CAPS: OSM_CAPS {
-            compatible = "zmk,behavior-tap-dance";
-            label = "OSM_CAPS";
-            #binding-cells = <0>;
-            bindings = <&sk LSHFT>, <&cw>;
-        };
     };
 
     combos {
@@ -863,11 +849,11 @@
 
         IME {
             bindings = <
-&none  &none  &none         &none         &none      &none   &none    &none  &none  &none
-&none  &none  &OSM_CAPS     &IME          &kp GRAVE  &none   &none    &none  &none  &none
-&none  &none  &none         &none         &none      &none   &none    &none  &none  &none
-&none  &none  &kp LEFT_WIN  &kp LEFT_ALT  &kp LCTRL  &none   &none    &none  &none  &none
-                                                     &karte  &evalue
+&none      &none  &none           &none             &none      &none   &none    &none  &none  &none
+&sk LSHFT  &cw    &kp INT_HENKAN  &kp INT_MUHENKAN  &kp GRAVE  &none   &none    &none  &none  &none
+&none      &none  &none           &none             &none      &none   &none    &none  &none  &none
+&none      &none  &kp LEFT_WIN    &kp LEFT_ALT      &kp LCTRL  &none   &none    &none  &none  &none
+                                                               &karte  &evalue
             >;
         };
 
